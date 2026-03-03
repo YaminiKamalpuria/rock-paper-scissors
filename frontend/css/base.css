@@ -1,0 +1,11 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #89C15E;
+  color: white;
+  text-align: center;
+}
+
+.hidden {
+  display: none;
+}

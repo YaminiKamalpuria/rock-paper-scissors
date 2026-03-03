@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Rock Paper Scissors</title>
+
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/layout.css">
+  <link rel="stylesheet" href="./css/components.css">
+  <link rel="stylesheet" href="./css/modal.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<div class="header">
+  <div class="title">
+    ROCK<br>
+    PAPER<br>
+    SCISSORS
+  </div>
+
+  <div class="score-wrapper">
+    <div class="score-box">
+      COMPUTER SCORE
+      <div id="pcScore">0</div>
+    </div>
+
+    <div class="score-box">
+      YOUR SCORE
+      <div id="userScore">0</div>
+    </div>
+  </div>
+</div>
+
+<!-- START SCREEN -->
+<div id="startScreen">
+
+  <div class="triangle-container">
+
+    <div class="line line1"></div>
+    <div class="line line2"></div>
+    <div class="line line3"></div>
+
+    <button class="choice rock top-left" data-choice="rock">✊</button>
+    <button class="choice scissors top-right" data-choice="scissors">✌</button>
+    <button class="choice paper bottom" data-choice="paper">✋</button>
+
+  </div>
+
+</div>
+
+<!-- RESULT SCREEN -->
+<div id="resultScreen" class="hidden">
+
+  <div class="result-layout">
+
+    <div>
+      <p>YOU PICKED</p>
+      <div id="userPick" class="circle"></div>
+    </div>
+
+    <div class="center-result">
+      <h2 id="resultText"></h2>
+      <button id="playAgain" class="btn">PLAY AGAIN</button>
+      <button id="nextBtn" class="btn hidden">NEXT</button>
+    </div>
+
+    <div>
+      <p>PC PICKED</p>
+      <div id="pcPick" class="circle"></div>
+    </div>
+
+  </div>
+
+</div>
+
+<!-- HURRAY SCREEN -->
+<div id="hurrayScreen" class="hidden">
+
+  <div class="stars"></div>
+
+  <div class="trophy">🏆</div>
+
+  <h1>HURRAY!!</h1>
+  <p>YOU WON THE GAME</p>
+
+  <button id="hurrayPlayAgain" class="btn">PLAY AGAIN</button>
+
+</div>
+
+<!-- RULES BUTTON -->
+<button id="rulesBtn" class="rules-btn">RULES</button>
+
+<!-- MODAL -->
+<div id="rulesModal" class="modal hidden">
+  <div class="modal-content">
+    <button id="closeModal" class="close-btn">✖</button>
+    <h3>Game Rules</h3>
+    <ul>
+      <li>Rock beats scissors</li>
+      <li>Scissors beat paper</li>
+      <li>Paper beats rock</li>
+    </ul>
+  </div>
+</div>
+
+<script src="./js/app.js"></script>
+
+</body>
+</html>
